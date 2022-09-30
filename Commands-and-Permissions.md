@@ -1,0 +1,9 @@
+Command | Permission | Description
+-- | -- | --
+report [player] [reason] | velocityreport.report | Report a player
+reportadmin | velocityreport.admin.use | Required to use `/reportadmin` commands
+reportadmin reports | velocityreport.admin.reports | See all active reports
+reportadmin myreports | velocityreport.admin.myreports | See all pending reports that you accepted
+reportadmin accept [id] | velocityreport.admin.accept | Accept report
+reportadmin done [id] | velocityreport.admin.done | Mark report as Done
+reportadmin reload | velocityreport.admin.reload | Reload configuration files
