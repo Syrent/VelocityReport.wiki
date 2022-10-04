@@ -1,8 +1,7 @@
-# Discord webhook
 If you don't know what a Discord webhook is you can read [Intro to Webhooks](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks) article on the Discord website.   
 If you don't know how to create a webhook you can read [Discord webhook](https://gist.github.com/jagrosh/5b1761213e33fc5b54ec7f6379034a22) tutorial by jagrosh.
 
-## Configuration
+# Configuration
 1. Put your webhook URL in `discord.webhook_url`.
 2. Change embed values as you like.
 3. Set `discord.enabled` to `true`
