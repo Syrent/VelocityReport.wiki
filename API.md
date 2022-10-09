@@ -27,10 +27,10 @@ data class Report(
 ```
 All report fields are mutable and you can change them
 ```kotlin
-    var reportID: UUID = UUID.randomUUID()
-    var stage = ReportStage.ACTIVE
-    var moderatorUUID: UUID? = null
-    var moderatorName: String? = null
+var reportID: UUID = UUID.randomUUID()
+var stage = ReportStage.ACTIVE
+var moderatorUUID: UUID? = null
+var moderatorName: String? = null
 ```
 Note: VelocityReport was created with Kotlin language. You can access everything via Java as well.
 
