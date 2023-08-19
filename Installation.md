@@ -1,5 +1,5 @@
 ## Bukkit/Spigot
-Installation on Bukkit/Spigot/Paper is as simple as it can be. Just put the plugin into `plugins` folder and restart the server. Dynamic (re)loads at runtime such as `/plugman load VelocityReport` to load the plugin are fully supported.
+Installation on Bukkit/Spigot/Paper is as simple as it can be. Just put the plugin into `plugins` folder and restart the server. Dynamic (re)loads at runtime such as `/plugman load VelocityReport` to load the plugin are semi-supported and may cause problems.
 
 ## Proxy installation
 ⚠️ Note: You have to use MySQL as the database method. otherwise, report data will NOT sync between servers.
