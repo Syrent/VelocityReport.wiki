@@ -8,4 +8,5 @@ reportadmin accept [id] | velocityreport.admin.accept | Accept report
 reportadmin done [id] | velocityreport.admin.done | Mark report as Done
 reportadmin reload | velocityreport.admin.reload | Reload configuration 
 --- | velocityreport.admin.notify.actionbar | See reports actionbar
+--- | velocityreport.admin.notify.message | Receive report notification message
 --- | velocityreport.bypass.cooldown | Bypass report cooldown
